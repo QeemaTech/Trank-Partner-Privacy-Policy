@@ -107,5 +107,5 @@ We keep your data while you use the App. After your account is deleted we delete
 We may update this policy from time to time and will show the date of the latest update at the top. Continued use of the App means you accept the updated policy.
 
 ## 9. Contact us
-- Email: privacy@trankpartner.example
+- Email: support@trankeg.com
 - Phone: +20 100 000 0000
