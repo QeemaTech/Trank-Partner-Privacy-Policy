@@ -1,7 +1,7 @@
 [privacy_policy.md](https://github.com/user-attachments/files/36438103/privacy_policy.md)
 # سياسة الخصوصية | Privacy Policy – Trank Partner
 
-> Placeholders to replace before publishing: contact email `privacy@trankpartner.example`, phone `+20 100 000 0000`, company name `Trank`.
+> Placeholders to replace before publishing: contact email `support@trankeg.com`, phone `+20 100 000 0000`, company name `Trank`.
 > The hosted/HTML version is `privacy_policy.html` (same content). Paste this Markdown into the backend content key `privacyPolicy` (dashboard) so the in-app screen shows it too.
 
 ---
